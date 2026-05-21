@@ -1,0 +1,16 @@
+{
+  "name": "blog-platform-with-comments",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@8.11.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "pnpm --dir client dev",
+    "dev:server": "pnpm --dir server dev",
+    "dev": "echo 'Run pnpm dev:server and pnpm dev:client in separate terminals'",
+    "build": "pnpm --dir client build"
+  }
+}
